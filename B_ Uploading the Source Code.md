@@ -16,11 +16,14 @@
 2. Click on the green button labelled "CODE" 
 	1. Basic user: Download the ZIP package. 
 	2. Advanced user: pull the git repo
+
 ![Download code](img/download-code.png)	
+
 3. Unzip the package on your computer
 ### Open the main Arduino sketch 
 1. Double-click on the file named "wonderpole_ensemble.ino" to open it in the Arduino IDE app. 
 2. The app will show you a message, telling you that the file needs to be inside a folder of the same name. Click OK to proceed. 
+
 ![Open the sketch](img/open-sketch.png)
 
 ### Install dependencies
@@ -34,14 +37,20 @@
 2. Some libraries need to be installed in the IDE. Go to the sidebar and open the Library Manager panel (the one with the books icon). Search for, and install the following libraries:
 	1. **Mozzi** by Tim Barrasss
 	2. **Bounce2** by Thomas O Fredericks
+
 ![Install libraries](img/install-libs.png)	
+
 ### Upload the code
 1. Connect the Wonderpole's Arduino Nano to your computer via a USB cable.
 2. Select the right port and board from the "Select Board" menu
+
 ![Select board](img/select-board1.png)
 ![Select board](img/select-board2.png)
+
 3. Click UPLOAD button (round green button with right facing arrow)
+
 ![Upload code](img/upload-code.png)
+
 ### Do a simple test
 Even without hooking up to a pair of speakers or headphones, we know that the code has been uploaded successfully when you observe the following:
 1. Two of the Arduino's onboard LEDs will be lit.
