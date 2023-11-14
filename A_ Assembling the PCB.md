@@ -1,6 +1,9 @@
-## Requirements
-1. Complete PCB kit (see BOM table below)
-2. Soldering kit
+## What You'll Need
+1. Complete PCB kit (see BOM table and image below)
+2. Soldering kit (soldering iron, solder, soldering iron stand, tip cleaner)
+3. Wire cutter
+4. Some masking tape and/or Blutak
+5. Tweezers
 
 ### Bill of Materials
 
@@ -30,6 +33,7 @@
 | BUTTON with LED       | button with built-in red LED | S5             | 1            |
 | POWER                 | 2-way switch                 | S6             | 1            |
 
+![Wonderpole PCB Components](img/wonderpole-components.JPG)
 
 ## Instructions
 
