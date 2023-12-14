@@ -20,21 +20,16 @@
 ![Download code](img/download-code.png)	
 
 3. Unzip the package on your computer
-### Open the main Arduino sketch 
-1. Double-click on the file named "wonderpole_ensemble.ino" to open it in the Arduino IDE app. 
-2. The app will show you a message, telling you that the file needs to be inside a folder of the same name. Click OK to proceed. 
+4. Transfer the folder into "Documents/Arduino"
+5. Rename the folder to "wonderpole_ensemble". *In Arduino land, the folder and the main sketch (.ino file) must share the same name.*
 
-![Open the sketch](img/open-sketch.png)
+### Open the Wonderpole sketch 
+1. Launch the Arduino IDE app.
+2. Open the Sketchbook panel from the sidebar on the left (the one with the folder icon).
+3. Double click on "wonderpole_ensemble" to open the project. 
 
 ### Install dependencies
-1. Some files need to be added one by one. Go to Sketch > Add File.. and add these files found inside the same folder as the main .ino file. The files should open in tabs.
-	1. accelerometer_advanced_setup.h
-	2. accelerometer.h
-	3. controls.h
-	4. ribbon.h
-	5. setup.h
-	6. params.h
-2. Some libraries need to be installed in the IDE. Go to the sidebar and open the Library Manager panel (the one with the books icon). Search for, and install the following libraries:
+1. Some libraries need to be installed in the IDE. Go to the sidebar and open the Library Manager panel (the one with the books icon). Search for, and install the following libraries:
 	1. **Mozzi** by Tim Barrasss
 	2. **Bounce2** by Thomas O Fredericks
 
@@ -57,3 +52,5 @@ Even without hooking up to a pair of speakers or headphones, we know that the co
 2. The accelerometer module's green LED is on.
 3. The tactile button's LED will be on.
 4. When you press the tactile button, the other LED bulb next to the accelerometer module will light up.
+
+Check if all potentiometers and switches are functioning. Refer to the instructional video for the expected functionality and default sounds.
