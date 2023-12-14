@@ -37,4 +37,7 @@
 
 ## Instructions
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/SM_TrBpTEcc?si=DTWpqgTN5-WuBL8E" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+Watch the [instructional video on Youtube](https://youtu.be/SM_TrBpTEcc?si=PJ4MhJiNpjW_wZHj).
+
+[![IMAGE ALT TEXT HERE](img/video-thumbnail-0.png)](https://youtu.be/SM_TrBpTEcc?si=PJ4MhJiNpjW_wZHj) 
+
