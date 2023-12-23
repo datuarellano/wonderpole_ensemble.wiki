@@ -1,7 +1,6 @@
-# Welcome to the wonderpole_ensemble wiki!
+# Welcome to the Wonderpole Ensemble wiki!
 
-`
-Work in progress
-`
+![Wonderpole Trio](img/wonderpole_trio.JPG)
 
-## Wonderpole
+This wiki is still a work in progress. However, as of `23 December 2023`, text and video instructions for Parts A, B, and C, have been completed!
+
