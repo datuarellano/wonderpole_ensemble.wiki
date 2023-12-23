@@ -54,3 +54,9 @@ Even without hooking up to a pair of speakers or headphones, we know that the co
 4. When you press the tactile button, the other LED bulb next to the accelerometer module will light up.
 
 Check if all potentiometers and switches are functioning. Refer to the instructional video for the expected functionality and default sounds.
+
+---
+
+Watch the [instructional video on Youtube](https://youtu.be/qaJtPftjJcc?si=Vhmsvd2NGTaTXLjp).
+
+[![Wonderpole Build Guide Video Part B on Youtube](img/thumb_2.png)](https://youtu.be/qaJtPftjJcc?si=Vhmsvd2NGTaTXLjp)

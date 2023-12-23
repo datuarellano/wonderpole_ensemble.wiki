@@ -37,7 +37,7 @@
 
 ## Instructions
 
-Watch the [instructional video on Youtube](https://youtu.be/SM_TrBpTEcc?si=PJ4MhJiNpjW_wZHj).
+Watch the [instructional video on Youtube](https://youtu.be/XJjtYhYx_Ho?si=H4FCvdpjKEE8n8Xn).
 
-[![IMAGE ALT TEXT HERE](img/video-thumbnail-0.png)](https://youtu.be/SM_TrBpTEcc?si=PJ4MhJiNpjW_wZHj) 
+[![Wonderpole Build Guide Video Part A on Youtube](img/thumb_1.png)](https://youtu.be/XJjtYhYx_Ho?si=H4FCvdpjKEE8n8Xn) 
 
